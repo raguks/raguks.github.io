@@ -128,9 +128,9 @@ comments:
   # Giscus options › https://giscus.app
   giscus:
     repo: raguks/raguks.github.io # <gh-username>/<repo>
-    repo_id: # paste from giscus.app
+    repo_id: R_kgDOU5ZI0w
     category: Announcements # or your chosen GitHub Discussion category
-    category_id: # paste from giscus.app
+    category_id: DIC_kwDOU5ZI084DMfaK
     mapping: pathname # optional, default to 'pathname'
     strict: 0 # optional, default to '0'
     input_position: bottom # optional, default to 'bottom'
