@@ -1,6 +1,6 @@
 ---
 title: "Keeping Indian Democracy Clean: Power, Pragmatism, and the Future of Electoral Cleansing"
-categories: [Dharma]
+categories: [Dharma, Artha]
 tags: [Niti, Democracy, Institutions]
 ---
 When you look at global democracies, electoral engagement in India standout. While voter turnout in many Western countries struggles and public trust in institutions cracks, Indian elections are vibrant, massive, and deeply participatory. Millions of everyday citizens turn out to vote, proving that democracy isn't just an idea—it is a daily reality.
