@@ -1,3 +1,8 @@
+---
+title: "India’s New Electoral Map: What a 50% Parliament Expansion Means for Voters, Communities, Cities, and Power"
+categories: [Dharma]
+tags: [Niti, Delimitation, India, Politics, Women]
+---
 # India’s New Electoral Map
 
 ### *What a 50% Parliament Expansion Means for Voters, Communities, Cities, and Power*
