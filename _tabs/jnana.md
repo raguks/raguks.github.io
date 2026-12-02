@@ -26,7 +26,7 @@ Science belongs under Jñāna because its primary purpose is to develop, test, a
 The engineering applications of science belong under Tantra. The social responsibilities arising from science belong under Dharma. The commercial organization of science may belong under Artha.
 ---
 
-## Articles in Dharma
+## Articles in Jñāna
 
 {% assign dharma_posts = site.categories['Jñāna'] | default: site.categories['Jñāna'] %}
 

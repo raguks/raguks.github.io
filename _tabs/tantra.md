@@ -25,7 +25,7 @@ Science belongs primarily under Jñāna when the central question concerns under
 Scientific tools, computational methods, engineered instruments, and practical applications belong under Tantra.
 ---
 
-## Articles in Dharma
+## Articles in Tantra
 
 {% assign dharma_posts = site.categories['tantra'] | default: site.categories['tantra'] %}
 
