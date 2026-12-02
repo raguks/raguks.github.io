@@ -1,5 +1,6 @@
 ---
 title: "Laying RIP to rest - in peace!"
+categories: [Jñāna, Dharma]
 date: 2014-08-22
 author: "Ragu Kattinakere"
 tags: ["culture", "language", "tradition", "thought-slot"]

@@ -1,6 +1,6 @@
 ---
 title: "Bhūmi Pūrṇimā: Our Hindu Earth Day"
-categories: [Dharma]
+categories: [Dharma, Jñāna]
 tags: [Bhūmi, Earth, Conservation]
 ---
 # **Bhūmi Pūrṇimā: Our Hindu Earth Day**
