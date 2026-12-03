@@ -27,7 +27,7 @@ Scientific tools, computational methods, engineered instruments, and practical a
 
 ## Articles in Tantra
 
-{% assign dharma_posts = site.categories['tantra'] | default: site.categories['tantra'] %}
+{% assign dharma_posts = site.categories['Tantra'] | default: site.categories['Tantra'] %}
 
 {% if dharma_posts and dharma_posts.size > 0 %}
   <div id="post-list" class="flex-grow-1 px-xl-1 mt-4">

@@ -26,7 +26,7 @@ When an economic question is mainly about justice, regulation, public responsibi
 
 ## Articles in Artha
 
-{% assign dharma_posts = site.categories['artha'] | default: site.categories['artha'] %}
+{% assign dharma_posts = site.categories['Artha'] | default: site.categories['Artha'] %}
 
 {% if dharma_posts and dharma_posts.size > 0 %}
   <div id="post-list" class="flex-grow-1 px-xl-1 mt-4">
