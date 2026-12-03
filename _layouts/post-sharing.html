@@ -1,8 +1,8 @@
-{% if page.tags contains 'ai-generated' %}
+{% if page.ai_generated or page['ai-generated'] %}
   <blockquote class="ai-disclosure mb-4">
     <strong>AI Generation, Framing &amp; Bias Note:</strong> The core ideas, associations, relational framing, and decisions on what to include, emphasize, or omit in this piece are mine, while the prose and broader text generation were produced by AI. Where complex subjects, data, or multi-factor relationships are involved, some details may be inaccurate or reflect subtle AI biases that are difficult to fully verify or correct—please treat complex claims as provisional and verify independently.
   </blockquote>
-{% elsif page.tags contains 'ai-assisted' %}
+{% elsif page.ai_assisted or page['ai-assisted'] %}
   <blockquote class="ai-disclosure mb-4">
     <strong>Authorship &amp; Verification Note:</strong> The core thesis, analytical framing, and intellectual direction of this piece are mine, while AI was used to help articulate the prose for my ideas, expand supporting details, and assist with research and verification. I have reviewed and shaped the argument, though readers should independently check critical facts or technical points where needed.
   </blockquote>
