@@ -1,9 +1,33 @@
 {% if page.tags contains 'ai-generated' %}
-  <blockquote class="ai-disclosure">
+  <blockquote class="ai-disclosure mb-4">
     <strong>AI Generation, Framing &amp; Bias Note:</strong> The core ideas, associations, relational framing, and decisions on what to include, emphasize, or omit in this piece are mine, while the prose and broader text generation were produced by AI. Where complex subjects, data, or multi-factor relationships are involved, some details may be inaccurate or reflect subtle AI biases that are difficult to fully verify or correct—please treat complex claims as provisional and verify independently.
   </blockquote>
 {% elsif page.tags contains 'ai-assisted' %}
-  <blockquote class="ai-disclosure">
+  <blockquote class="ai-disclosure mb-4">
     <strong>Authorship &amp; Verification Note:</strong> The core thesis, analytical framing, and intellectual direction of this piece are mine, while AI was used to help articulate the prose for my ideas, expand supporting details, and assist with research and verification. I have reviewed and shaped the argument, though readers should independently check critical facts or technical points where needed.
   </blockquote>
 {% endif %}
+
+<!-- Social media sharing buttons (replaces Chirpy's default post-sharing.html) -->
+<div class="share-wrapper d-flex align-items-center">
+  <span class="share-label text-muted">{{ site.data.locales[include.lang].post.share }}</span>
+  <span class="share-icons">
+    {% capture share_url %}{{ page.url | absolute_url }}{% endcapture %}
+    {% capture share_title %}{{ page.title | url_encode }}{% endcapture %}
+
+    {% for platform in site.data.share.platforms %}
+      {% capture link %}{{ platform.link | replace: 'TITLE', share_title | replace: 'URL', share_url }}{% endcapture %}
+      <a
+        href="{{ link }}"
+        data-bs-toggle="tooltip"
+        data-bs-placement="top"
+        title="{{ platform.type }}"
+        target="_blank"
+        rel="noopener"
+        aria-label="{{ platform.type }}"
+      >
+        <i class="fa-fw {{ platform.icon }}"></i>
+      </a>
+    {% endfor %}
+  </span>
+</div>
