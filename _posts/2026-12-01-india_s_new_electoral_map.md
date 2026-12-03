@@ -3,6 +3,7 @@ title: "India’s New Electoral Map: What a 50% Parliament Expansion Means for V
 categories: [Dharma, Artha]
 tags: [Niti, Delimitation, India, Politics, Women]
 math: true
+ai-generated: true
 ---
 # India’s New Electoral Map
 
@@ -218,4 +219,4 @@ To evaluate whether an electoral map is fair rather than relying on political gu
 >
 > As the package heads to the Rajya Sabha and state legislatures for ratification, the legitimacy of India’s new electoral map will depend on five choices: **how the 2011 Census baseline handles urban growth, how seats are rounded across states, what population deviations are permitted, how transparently boundaries are drawn, and how regularly the map is reviewed.** The decisive question is not simply whether India has 543 or 816 MPs—it is whether the rules governing those new constituencies are public, reproducible, and fair.
 
-This article is largely AI generated based on specific questions.
+This article is largely AI generated based on specific questions. Verify before use.

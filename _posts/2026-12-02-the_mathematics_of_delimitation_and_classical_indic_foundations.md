@@ -214,3 +214,6 @@ Probability approximations such as Penrose’s $\sqrt{2/(\pi N)}$ asymptotic for
 3. **Sarasvati Amma, T. A.** *Geometry in Ancient and Medieval India.* Motilal Banarsidass, 1979.
 4. **Colebrooke, Henry Thomas (trans.).** *Algebra, with Arithmetic and Mensuration, from the Sanscrit of Brahmegupta and Bháscara.* John Murray, 1817. [Public-Domain Digital Edition via Internet Archive](https://archive.org/details/algebrawitharith00brahuoft)
 5. **Sarma, K. V., K. Ramasubramanian, M. D. Srinivas, and M. S. Sriram (trans. & eds.).** *Gaṇita-Yukti-Bhāṣā (Rationales in Mathematical Astronomy) of Jyeṣṭhadeva.* Hindustan Book Agency / Springer, 2008.
+
+
+This article is largely AI generated based on specific questions. Verify before use.
