@@ -3,6 +3,7 @@ title: "The Mathematics of Delimitation: Game Theory, Spatial Geometry, Ensemble
 categories: [Jñāna, Artha]
 tags: [Math, Science, Niti, Delimitation, India, Politics, Women]
 math: true
+chart: true
 ai-generated: true
 ---
 # The Mathematics of Delimitation
@@ -23,11 +24,90 @@ ai-generated: true
 
 In mathematical political science, a single voter’s institutional "power" is measured by **pivotality**—the probability that one individual ballot breaks an exact tie and flips a constituency’s outcome from losing to winning.
 
-In his seminal 1946 paper, British mathematician and geneticist Lionel S. Penrose demonstrated that in a constituency of $N$ voters making independent, equally likely binary choices ($p = 0.5$), the probability $P$ of a near-exact tie scales asymptotically with the central peak of a binomial distribution:
+In his seminal 1946 paper, British mathematician and geneticist Lionel S. Penrose demonstrated that in a constituency of $N$ voters making independent, equally likely binary choices ($p = 0.5$), the probability $P_{\text{pivotal}}(N)$ of casting the decisive vote scales asymptotically with the central peak of a binomial distribution:
 
-$$
-P_{\text{pivotal}}(N) = \binom{N-1}{\lfloor (N-1)/2 \rfloor} \left(\frac{1}{2}\right)^{N-1} \approx \sqrt{\frac{2}{\pi N}} \propto \frac{1}{\sqrt{N}}
-$$
+$$P_{\text{pivotal}}(N) = \binom{N-1}{\lfloor (N-1)/2 \rfloor}\left(\frac{1}{2}\right)^{N-1} \approx \sqrt{\frac{2}{\pi N}} \propto \frac{1}{\sqrt{N}}$$
+
+Rather than falling proportionally with electorate size as $\frac{1}{N}$, the decisive-vote probability declines much more slowly as $\frac{1}{\sqrt{N}}$ because random vote tallies cluster within roughly $\pm\sqrt{N}$ around a close split.
+
+### The Two-Tier Trade-Off of a Parliament Expansion
+
+Expanding a legislature—such as a 50% increase in seats—creates a structural tension across two tiers of representation:
+
+* **Tier 1 (Voter to Constituency Representative):** Smaller constituencies ($N$ decreases) increase each voter's pivotal voting weight ($1/\sqrt{N}$ increases) and shorten the geographic and social distance between voters and their representative. However, if seat growth is frozen or uneven across states with different population growth rates, voters in larger-electorate seats experience lower pivotal weight than voters in smaller-electorate seats.
+* **Tier 2 (Representative to Legislative Floor):** When total seats $S$ expand by a factor $k$ (for instance, a $1.5\times$ expansion), each individual legislator's raw seat share falls to $\frac{1}{kS}$—a $\left(1 - \frac{1}{k}\right)$ reduction in floor share (a $33.3\%$ drop for a $1.5\times$ expansion)—while an individual legislator's pivotal voting power on close floor votes scales as $\frac{1}{\sqrt{S}}$.
+
+### Interactive Explorer: Penrose Scaling vs. Linear Scaling
+
+<div style="margin: 1.5rem 0;">
+  <label for="expansionSelect"><strong>Parliament Expansion Factor:</strong></label>
+  <select id="expansionSelect" style="margin-left: 0.5rem; padding: 0.25rem 0.5rem;">
+    <option value="1.0">1.0x (Baseline)</option>
+    <option value="1.25">1.25x (+25% Seats)</option>
+    <option value="1.5" selected>1.5x (+50% Seats)</option>
+    <option value="2.0">2.0x (+100% Seats)</option>
+  </select>
+  <canvas id="penroseChart" height="140" style="margin-top: 1rem;"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+(function () {
+  const ctx = document.getElementById('penroseChart');
+  const select = document.getElementById('expansionSelect');
+  if (!ctx || !select) return;
+
+  const baseN = 1800000;
+  const sizes = [600000, 900000, 1200000, 1500000, 1800000, 2400000, 3000000];
+
+  function buildSeries(factor) {
+    const refN = baseN / factor;
+    const penroseIdx = sizes.map((n) => Number((100 * Math.sqrt(refN / n)).toFixed(1)));
+    const linearIdx = sizes.map((n) => Number((100 * (refN / n)).toFixed(1)));
+    return { penroseIdx, linearIdx };
+  }
+
+  const initial = buildSeries(parseFloat(select.value));
+  const chart = new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels: sizes.map((n) => (n / 1000000).toFixed(1) + 'M'),
+      datasets: [
+        {
+          label: 'Penrose Law (1 / sqrt(N), Index)',
+          data: initial.penroseIdx,
+          borderWidth: 2,
+          tension: 0.25
+        },
+        {
+          label: 'Linear Scaling (1 / N, Index)',
+          data: initial.linearIdx,
+          borderWidth: 2,
+          borderDash: [6, 4],
+          tension: 0.25
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        tooltip: { enabled: true }
+      },
+      scales: {
+        x: { title: { display: true, text: 'Constituency Electorate Size' } },
+        y: { title: { display: true, text: 'Relative Pivotal Weight Index' } }
+      }
+    }
+  });
+
+  select.addEventListener('change', function () {
+    const next = buildSeries(parseFloat(this.value));
+    chart.data.datasets[0].data = next.penroseIdx;
+    chart.data.datasets[1].data = next.linearIdx;
+    chart.update();
+  });
+})();
+</script>
 
 This yields **Penrose’s Square Root Law**, which exposes a fundamental two-tier trade-off when a parliament expands:
 
