@@ -1,6 +1,6 @@
 ---
 title: "The Mathematics of Delimitation: Game Theory, Spatial Geometry, Ensemble Simulations, and Classical Indic Foundations"
-categories: [Jñāna, Artha]
+categories: [Jñāna, Tantra]
 tags: [Math, Science, Niti, Delimitation, India, Politics, Women]
 math: true
 chart: true
