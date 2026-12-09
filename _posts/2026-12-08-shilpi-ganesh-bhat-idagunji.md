@@ -96,7 +96,7 @@ Without the deity, the temple is empty. Without form, divinity lacks presence.
 
 A full length interview in Kannada with more details is available on YouTube for those interested.
 
-![Shilpi Ganesh Bhat Indugunji](assets/img/posts/ganesh-bhat/portrait-1.jpg){: style="width: 180px; height: auto; display: block; margin: 1rem 0;" }
+![Shilpi Ganesh Bhat Indugunji](assets/img/posts/ganesh-bhat/portrait-1.jpg){: style="width: 180px !important; height: auto !important; margin-left: 0 !important; margin-right: auto !important; float: left !important;" }
 
 ## Bio: Dr. Ganesh Bhat, Idujunji
 
