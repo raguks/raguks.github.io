@@ -18,7 +18,7 @@ tags: [shilpa shastra, sculpture, ayodhya, ram lalla, ganesh bhat idagunji, indi
 
 *Interview, translation and abridging: Ragu Kattinakere, Prabha Hebbar*
 
-![Shilpi Ganesh Bhat Indugunji](assets/img/posts/ganesh-bhat/portrait-1.jpg)
+![Shilpi Ganesh Bhat Indugunji](assets/img/posts/ganesh-bhat/portrait-1.jpg){: style="width: 180px; height: auto; display: block; margin: 1rem 0;" }
 
 **Interviewer:** When people encounter words like *Veda*, *Upaniṣad*, *Āgama*, or *Śilpa Śāstra*, they often think of them as books. You see them differently. Could you explain why?
 
@@ -96,7 +96,7 @@ Without the deity, the temple is empty. Without form, divinity lacks presence.
 
 A full length interview in Kannada with more details is available on YouTube for those interested.
 
-![Shilpi Ganesh Bhat Indugunji](assets/img/posts/ganesh-bhat/portrait-1.jpg)
+![Shilpi Ganesh Bhat Indugunji](assets/img/posts/ganesh-bhat/portrait-1.jpg){: style="width: 180px; height: auto; display: block; margin: 1rem 0;" }
 
 ## Bio: Dr. Ganesh Bhat, Idujunji
 
